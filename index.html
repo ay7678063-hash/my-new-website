@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Food Recipe , khaja ghar </title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f2f2f2;
+}
+header{
+    background:#ff6f00;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+nav{
+    background:#333;
+    padding:10px;
+    text-align:center;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+.container{
+    padding:20px;
+}
+#search{
+    width:100%;
+    padding:12px;
+    margin-bottom:20px;
+}
+.recipe{
+    background:white;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:10px;
+    box-shadow:0 0 8px rgba(0,0,0,0.1);
+}
+h2{
+    color:#ff6f00;
+}
+button{
+    background:#ff6f00;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🍽️ Food Recipe Website</h1>
+<p>20 Delicious Recipes</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+</nav>
+
+<div class="container">
+
+<input type="text" id="search" placeholder="Search recipe..." onkeyup="searchRecipe()">
+
+<!-- 20 RECIPES -->
+<div class="recipe"><h2>🍕 Pizza</h2><p>Cheese, sauce, vegetables</p><button onclick="like('Pizza')">Like</button></div>
+<div class="recipe"><h2>🍔 Burger</h2><p>Bun, patty, cheese</p><button onclick="like('Burger')">Like</button></div>
+<div class="recipe"><h2>🍟 French Fries</h2><p>Potato, oil, salt</p><button onclick="like('French Fries')">Like</button></div>
+<div class="recipe"><h2>🍝 Pasta</h2><p>Pasta, sauce, cheese</p><button onclick="like('Pasta')">Like</button></div>
+<div class="recipe"><h2>🍜 Noodles</h2><p>Noodles, vegetables</p><button onclick="like('Noodles')">Like</button></div>
+<div class="recipe"><h2>🍛 Dal Bhat</h2><p>Rice, lentils</p><button onclick="like('Dal Bhat')">Like</button></div>
+<div class="recipe"><h2>🥟 Momo</h2><p>Flour, vegetables</p><button onclick="like('Momo')">Like</button></div>
+<div class="recipe"><h2>🍚 Fried Rice</h2><p>Rice, vegetables</p><button onclick="like('Fried Rice')">Like</button></div>
+<div class="recipe"><h2>🍳 Omelette</h2><p>Eggs, salt</p><button onclick="like('Omelette')">Like</button></div>
+<div class="recipe"><h2>🥪 Sandwich</h2><p>Bread, vegetables</p><button onclick="like('Sandwich')">Like</button></div>
+
+<div class="recipe"><h2>🍰 Cake</h2><p>Flour, sugar</p><button onclick="like('Cake')">Like</button></div>
+<div class="recipe"><h2>🧁 Cupcake</h2><p>Flour, cream</p><button onclick="like('Cupcake')">Like</button></div>
+<div class="recipe"><h2>🍪 Cookies</h2><p>Flour, butter</p><button onclick="like('Cookies')">Like</button></div>
+<div class="recipe"><h2>🍩 Donut</h2><p>Flour, sugar</p><button onclick="like('Donut')">Like</button></div>
+<div class="recipe"><h2>🍓 Fruit Salad</h2><p>Mixed fruits</p><button onclick="like('Fruit Salad')">Like</button></div>
+<div class="recipe"><h2>🥗 Salad</h2><p>Vegetables</p><button onclick="like('Salad')">Like</button></div>
+<div class="recipe"><h2>🍗 Fried Chicken</h2><p>Chicken, spices</p><button onclick="like('Fried Chicken')">Like</button></div>
+<div class="recipe"><h2>🍖 BBQ</h2><p>Meat, sauce</p><button onclick="like('BBQ')">Like</button></div>
+<div class="recipe"><h2>🍲 Soup</h2><p>Vegetables, water</p><button onclick="like('Soup')">Like</button></div>
+<div class="recipe"><h2>🍞 Bread Toast</h2><p>Bread, butter</p><button onclick="like('Toast')">Like</button></div>
+
+</div>
+
+<footer>
+<p>© 2025 Food Recipe Website | Nishant. Project</p>
+</footer>
+
+<script>
+function searchRecipe(){
+    let input=document.getElementById("search").value.toLowerCase();
+    let recipes=document.getElementsByClassName("recipe");
+    for(let i=0;i<recipes.length;i++){
+        let text=recipes[i].innerText.toLowerCase();
+        recipes[i].style.display=text.includes(input)?"":"none";
+    }
+}
+function like(food){
+    alert("You liked "+food+" 😋");
+}
+</script>
+
+</body>
+</html>
